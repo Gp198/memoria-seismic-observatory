@@ -2,8 +2,8 @@
 
 ## Estado do catálogo
 
-- Eventos preferenciais: **88,558**
-- Período: **1693-06-07 00:00:00+00:00** a **2026-11-29 05:39:57+00:00**
+- Eventos preferenciais: **88,566**
+- Período: **1693-06-07 00:00:00+00:00** a **2026-11-30 07:50:57+00:00**
 - Fontes: **ISC, IPMA, AHEAD**
 
 ### Eventos por fonte
@@ -11,24 +11,24 @@
 | Fonte | Eventos |
 |---|---:|
 | ISC | 86351 |
-| IPMA | 2125 |
+| IPMA | 2133 |
 | AHEAD | 82 |
 
 ### Eventos por domínio
 
 | Domínio | Eventos |
 |---|---:|
-| Fora dos domínios piloto | 50622 |
-| Margem Sudoeste Ibérica | 35602 |
-| Vale Inferior do Tejo | 2334 |
+| Fora dos domínios piloto | 50624 |
+| Margem Sudoeste Ibérica | 35607 |
+| Vale Inferior do Tejo | 2335 |
 
 ### Magnitude de completude
 
 | Domínio | Amostra | Mc estimada |
 |---|---:|---:|
-| Fora dos domínios piloto | 44740 | 1.45 |
-| Margem Sudoeste Ibérica | 33780 | 1.45 |
-| Vale Inferior do Tejo | 2279 | 1.05 |
+| Fora dos domínios piloto | 44742 | 1.45 |
+| Margem Sudoeste Ibérica | 33785 | 1.45 |
+| Vale Inferior do Tejo | 2280 | 1.05 |
 
 ## Fingerprints mais recentes
 
@@ -47,11 +47,11 @@
 | complete | Vale Inferior do Tejo | 365 | 2026-11-28 00:00:00+00:00 | 95 | 25 | Período instrumental contemporâneo | 1.5 | 4.4 | 0.28817204301075267 | 930.0 | 4.673366834170858 | 0.06487031573495489 | 0.7026058983721168 |
 | declustered | Vale Inferior do Tejo | 365 | 2026-11-28 00:00:00+00:00 | 72 | 14 | Período instrumental contemporâneo | 1.5 | 4.4 | 0.001075268817204301 | 930.0 | 4.673366834170858 | 1.4029248142644057e-06 | 0.4523283602512326 |
 | declustered | Fora dos domínios piloto | 90 | 2026-11-29 00:00:00+00:00 | 365 | 261 | Período instrumental contemporâneo | 1.5 | 5.3 | 0.6611909650924025 | 974.0 | 4.89447236180905 | 0.2685472538468718 | 0.9120733822676241 |
-| complete | Vale Inferior do Tejo | 30 | 2026-11-29 00:00:00+00:00 | 8 | 1 | Período instrumental contemporâneo | 1.5 | 2.5 | 0.3133402275077559 | 967.0 | 98.11647814106078 | 0.23006268655667028 | 0.4106832909846271 |
-| declustered | Vale Inferior do Tejo | 30 | 2026-11-29 00:00:00+00:00 | 8 | 1 | Período instrumental contemporâneo | 1.5 | 2.5 | 0.34818652849740933 | 965.0 | 102.4222223949448 | 0.2629303934443985 | 0.4444188539577595 |
+| complete | Vale Inferior do Tejo | 30 | 2026-11-29 00:00:00+00:00 | 9 | 1 | Período instrumental contemporâneo | 1.5 | 2.5 | 0.3133402275077559 | 967.0 | 98.11647814106078 | 0.23006268655667028 | 0.4106832909846271 |
+| declustered | Vale Inferior do Tejo | 30 | 2026-11-29 00:00:00+00:00 | 9 | 1 | Período instrumental contemporâneo | 1.5 | 2.5 | 0.34818652849740933 | 965.0 | 102.4222223949448 | 0.2629303934443985 | 0.4444188539577595 |
 | complete | Fora dos domínios piloto | 90 | 2026-11-29 00:00:00+00:00 | 562 | 415 | Período instrumental contemporâneo | 1.5 | 5.3 | 0.7392197125256673 | 974.0 | 4.89447236180905 | 0.32445662869769876 | 0.9435982006951517 |
-| declustered | Margem Sudoeste Ibérica | 90 | 2026-11-29 00:00:00+00:00 | 481 | 129 | Período instrumental contemporâneo | 1.5 | 3.6 | 0.24537987679671458 | 974.0 | 6.910347152339589 | 0.06352614140964252 | 0.609177505267174 |
-| complete | Margem Sudoeste Ibérica | 90 | 2026-11-29 00:00:00+00:00 | 531 | 143 | Período instrumental contemporâneo | 1.5 | 3.6 | 0.1919917864476386 | 974.0 | 9.609311249336196 | 0.05182914351747553 | 0.5080850062349958 |
+| declustered | Margem Sudoeste Ibérica | 90 | 2026-11-29 00:00:00+00:00 | 483 | 131 | Período instrumental contemporâneo | 1.5 | 3.6 | 0.26386036960985626 | 974.0 | 6.910347152339589 | 0.07161335374903932 | 0.6248456734109114 |
+| complete | Margem Sudoeste Ibérica | 90 | 2026-11-29 00:00:00+00:00 | 533 | 145 | Período instrumental contemporâneo | 1.5 | 3.6 | 0.20944558521560575 | 974.0 | 9.609311249336196 | 0.059673313301744274 | 0.5251790346314203 |
 
 ## Limite de comunicação
 
