@@ -2,8 +2,8 @@
 
 ## Estado do catálogo
 
-- Eventos preferenciais: **88,679**
-- Período: **1693-06-07 00:00:00+00:00** a **2026-12-09 16:11:57+00:00**
+- Eventos preferenciais: **88,688**
+- Período: **1693-06-07 00:00:00+00:00** a **2026-12-10 13:03:11+00:00**
 - Fontes: **ISC, IPMA, AHEAD**
 
 ### Eventos por fonte
@@ -11,23 +11,23 @@
 | Fonte | Eventos |
 |---|---:|
 | ISC | 86351 |
-| IPMA | 2246 |
+| IPMA | 2255 |
 | AHEAD | 82 |
 
 ### Eventos por domínio
 
 | Domínio | Eventos |
 |---|---:|
-| Fora dos domínios piloto | 50669 |
-| Margem Sudoeste Ibérica | 35667 |
+| Fora dos domínios piloto | 50676 |
+| Margem Sudoeste Ibérica | 35669 |
 | Vale Inferior do Tejo | 2343 |
 
 ### Magnitude de completude
 
 | Domínio | Amostra | Mc estimada |
 |---|---:|---:|
-| Fora dos domínios piloto | 44785 | 1.45 |
-| Margem Sudoeste Ibérica | 33844 | 1.45 |
+| Fora dos domínios piloto | 44792 | 1.45 |
+| Margem Sudoeste Ibérica | 33846 | 1.45 |
 | Vale Inferior do Tejo | 2288 | 1.05 |
 
 ## Fingerprints mais recentes
@@ -48,10 +48,10 @@
 | complete | Margem Sudoeste Ibérica | 365 | 2026-12-08 00:00:00+00:00 | 1729 | 629 | Período instrumental contemporâneo | 1.5 | 4.5 | 0.23931623931623933 | 936.0 | 4.703517587939703 | 0.047359286168258796 | 0.665657907880995 |
 | declustered | Fora dos domínios piloto | 365 | 2026-12-08 00:00:00+00:00 | 1040 | 797 | Período instrumental contemporâneo | 1.5 | 5.3 | 0.44764957264957267 | 936.0 | 4.703517587939703 | 0.13695181358353653 | 0.8054163934181577 |
 | declustered | Margem Sudoeste Ibérica | 365 | 2026-12-08 00:00:00+00:00 | 1542 | 554 | Período instrumental contemporâneo | 1.5 | 4.5 | 0.23717948717948717 | 936.0 | 4.703517587939703 | 0.046631137548206414 | 0.6640337384194839 |
-| declustered | Fora dos domínios piloto | 30 | 2026-12-09 00:00:00+00:00 | 107 | 78 | Período instrumental contemporâneo | 1.5 | 5.2 | 0.5792682926829268 | 984.0 | 7.0710612857206385 | 0.25713198765670203 | 0.845596062346327 |
-| complete | Margem Sudoeste Ibérica | 30 | 2026-12-09 00:00:00+00:00 | 167 | 50 | Período instrumental contemporâneo | 1.5 | 3.6 | 0.3048780487804878 | 984.0 | 55.40066392890046 | 0.19962294769943192 | 0.43543787919379484 |
-| complete | Fora dos domínios piloto | 30 | 2026-12-09 00:00:00+00:00 | 147 | 108 | Período instrumental contemporâneo | 1.5 | 5.2 | 0.6605691056910569 | 984.0 | 14.974515082118462 | 0.41133701138569434 | 0.8442378004536856 |
-| declustered | Margem Sudoeste Ibérica | 30 | 2026-12-09 00:00:00+00:00 | 161 | 46 | Período instrumental contemporâneo | 1.5 | 3.6 | 0.3709349593495935 | 984.0 | 44.96802718111052 | 0.24519597557750372 | 0.5169895858158685 |
+| declustered | Fora dos domínios piloto | 30 | 2026-12-09 00:00:00+00:00 | 110 | 80 | Período instrumental contemporâneo | 1.5 | 5.2 | 0.5975609756097561 | 984.0 | 7.0710612857206385 | 0.270241747634602 | 0.856192775446049 |
+| complete | Margem Sudoeste Ibérica | 30 | 2026-12-09 00:00:00+00:00 | 168 | 50 | Período instrumental contemporâneo | 1.5 | 3.6 | 0.3048780487804878 | 984.0 | 55.40066392890046 | 0.19962294769943192 | 0.43543787919379484 |
+| complete | Fora dos domínios piloto | 30 | 2026-12-09 00:00:00+00:00 | 150 | 110 | Período instrumental contemporâneo | 1.5 | 5.2 | 0.6636178861788617 | 984.0 | 14.974515082118462 | 0.41413463452644006 | 0.8462928636136875 |
+| declustered | Margem Sudoeste Ibérica | 30 | 2026-12-09 00:00:00+00:00 | 162 | 46 | Período instrumental contemporâneo | 1.5 | 3.6 | 0.3709349593495935 | 984.0 | 44.96802718111052 | 0.24519597557750372 | 0.5169895858158685 |
 
 ## Limite de comunicação
 
