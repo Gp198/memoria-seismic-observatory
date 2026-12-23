@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-21T10:41:52.948068+00:00",
-  "row_count": 143642,
+  "generated_at_utc": "2026-12-23T10:05:21.302877+00:00",
+  "row_count": 143993,
   "columns": [
     "event_id_memoria",
     "source_event_id",
@@ -43,7 +43,7 @@
   "parquet_written": true,
   "source_counts": {
     "ISC": 87864,
-    "IPMA": 55696,
+    "IPMA": 56047,
     "AHEAD": 82
   }
 }
